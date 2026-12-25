@@ -158,7 +158,7 @@ John,john@example.com
 
 **Project:** Guard Layer for an AI Agent
 
-**GitHub Repository:** [Add Direct Project Repository URL](https://github.com/TheSyedUmar)
+**GitHub Repository:** https://github.com/TheSyedUmar/ai-agent-guard
 
 ### Overview
 
@@ -301,7 +301,7 @@ Qdrant would be a suitable choice because it combines semantic search capabiliti
 
 **Project:** Guard Layer for an AI Agent
 
-**GitHub Repository:** [Add Direct Project Repository URL](https://github.com/TheSyedUmar)
+**GitHub Repository:** https://github.com/TheSyedUmar/ai-agent-guard
 
 ### Project Description
 
